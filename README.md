@@ -1,15 +1,5 @@
 # 🌬️ SmartAir – Intelligent Air Quality Monitoring & Alert System
 
-> 🧠 An IoT-based smart air quality monitoring solution designed for **healthy and productive classrooms**, created under the **Smart Education** theme.
-
----
-
-## 🧾 Overview
-**SmartAir** is an intelligent, affordable, and scalable IoT system that continuously monitors indoor air quality in classrooms.  
-It measures **CO₂, PM2.5, temperature, and humidity**, predicts deteriorating air conditions using AI, and sends **real-time alerts** to ensure students and teachers breathe clean air.
-
-This project was developed under **Problem Statement ID: PSH017 – Mini Air Quality Monitor**, for the **Make-a-thon / Smart India Hackathon**, by **Team Novaminds**.
-
 ---
 
 ## 🎯 Purpose
@@ -109,12 +99,6 @@ SmartAir was designed to:
 - Integrate **voice/SMS alerts** for teachers and staff.  
 - Implement **automated ventilation control systems**.  
 - Expand dashboard for **district-wide monitoring**.  
-
----
-
-**Category:** Hardware  
-**Theme:** Smart Education  
-**Hackathon:** Make-a-thon / Smart India Hackathon  
 
 ---
 
